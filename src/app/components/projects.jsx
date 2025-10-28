@@ -26,7 +26,7 @@ export default function Projects() {
                     <h2 className="card-title max-sm:text-sm">Airline Flight Delay Predictor (In Progress)</h2>
                     <p>The Airline Flight Delay Predictor uses machine learning to estimate the chance of a flight being delayed. It analyzes factors like flight history, weather, and airport activity to give travelers an idea of whether their flight will run on time. Built with Python and SQL, it highlights my skills in working with data, training models, and turning information into useful predictions.</p>
                     <div className="justify-end card-actions">
-                        <a href="https://github.com/drwwwww/Airline-Flight-Delay-Predictor-Backend" className="btn btn-primary">Link</a>
+                        <a href="https://github.com/drwwwww/Airline-Flight-Delay-Predictor" className="btn btn-primary">Link</a>
                     </div>
                 </div>
                 </div>
