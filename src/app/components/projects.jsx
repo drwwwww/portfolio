@@ -23,10 +23,29 @@ export default function Projects() {
                     <span className="badge badge-xs badge-secondary mt-1">Python</span>
                     <span className="badge badge-xs badge-soft badge-info mt-1">React.JS</span>
                     </div>
-                    <h2 className="card-title max-sm:text-sm">Airline Flight Delay Predictor (In Progress)</h2>
-                    <p>The Airline Flight Delay Predictor uses machine learning to estimate the chance of a flight being delayed. It analyzes factors like flight history, weather, and airport activity to give travelers an idea of whether their flight will run on time. Built with Python and SQL, it highlights my skills in working with data, training models, and turning information into useful predictions.</p>
+                    <h2 className="card-title max-sm:text-sm">Airline Flight Delay Predictor AI/ML Model</h2>
+                    <p>The Airline Flight Delay Predictor uses machine learning to determine whether a flight will be delayed. It analyzes factors like flight history, weather, and airport activity to give travelers an idea of whether their flight will run on time. Built with Python and Sci-Kit Learn, it highlights my skills in working with data, training models, and turning information into useful predictions.</p>
                     <div className="justify-end card-actions">
                         <a href="https://github.com/drwwwww/Airline-Flight-Delay-Predictor" className="btn btn-primary">Link</a>
+                    </div>
+                </div>
+                </div>
+
+                <div className="max-sm:mx-1 max-sm:card:xs card card-sm bg-black/30 backdrop-blur-md border border-black/20 rounded-lg shadow-md p-5">
+                <figure>
+                    <img
+                    src="https://images.unsplash.com/photo-1471005197911-88e9d4a7834d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1173"
+                    alt="Crocodile" />
+                </figure>
+                <div className="card-body">
+                    <div className="flex flex-row gap-1">
+                        <span className="badge badge-xs badge-soft badge-success mt-1">SciKit Learn</span>
+                    <span className="badge badge-xs badge-secondary mt-1">Python</span>
+                    </div>
+                    <h2 className="card-title max-sm:text-sm">Crocodile Age Predictor AI/ML Model</h2>
+                    <p>The Crocodile Age Classifier uses machine learning to determine whether a crocodile is a juvenile or adult based on physical measurements. By analyzing biometric data like length and weight, it helps demonstrate wildlife estimation techniques used in ecological research. Built with Python, Pandas, and scikit-learn, this project showcases my skills in data cleaning, feature engineering, model training, and deploying predictive tools for real-world scientific applications.</p>
+                    <div className="justify-end card-actions">
+                        <a href="https://github.com/drwwwww/CrocodileAgeClassifierML" className="btn btn-primary">Link</a>
                     </div>
                 </div>
                 </div>
