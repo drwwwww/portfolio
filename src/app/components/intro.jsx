@@ -51,7 +51,7 @@ export default function Intro() {
                     <div className="rd-corner rd-corner-tr"></div>
                     <div className="rd-corner rd-corner-bl"></div>
                     <div className="rd-corner rd-corner-br"></div>
-                    <h2 className="font-hud text-sm tracking-widest text-[var(--rd-red)] mb-2">// PROFILE</h2>
+                    <h2 className="font-hud text-sm tracking-widest text-[var(--rd-red)] mb-2">{"// PROFILE"}</h2>
                     <p className="text-[#d9d0d0] leading-relaxed">I&apos;m Andrew Bernadel, a computer science student and software engineer building AI-driven, mission-focused systems. Most recently I engineered a reinforcement-learning agent at Honeywell Technologies that autonomously navigates and completes intent-driven tasks across dynamic web environments. I work across Python, TypeScript, React, and Next.js, with hands-on experience in reinforcement learning, computer vision, and full-stack ML deployment — building tools that turn complex, unstructured environments into reliable, autonomous decision systems.</p>
                 </div>
             </motion.div>

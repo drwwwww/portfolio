@@ -40,7 +40,7 @@ export default function Skills() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
             >
-                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// LANGUAGES</h2>
+                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">{"// LANGUAGES"}</h2>
                 <div className="grid grid-cols-6 gap-4 mx-30 mb-8 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-3">
 
                 <IconCard label="Python">
@@ -68,7 +68,7 @@ export default function Skills() {
                 <TextCard label="SQL" />
                 </div>
 
-                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// AI · ML · REINFORCEMENT LEARNING</h2>
+                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">{"// AI · ML · REINFORCEMENT LEARNING"}</h2>
                 <div className="grid grid-cols-6 gap-4 mx-30 mb-8 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-3">
 
                 <TextCard label="PyTorch" />
@@ -93,7 +93,7 @@ export default function Skills() {
                 <TextCard label="Reinforcement Learning" />
                 </div>
 
-                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// FRAMEWORKS & TOOLING</h2>
+                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">{"// FRAMEWORKS & TOOLING"}</h2>
                 <div className="grid grid-cols-6 gap-4 mx-30 mb-8 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-3">
 
                 <IconCard label="React">

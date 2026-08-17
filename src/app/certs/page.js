@@ -20,7 +20,7 @@ export default function Certs() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
             >
-                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// CERTIFICATIONS</h2>
+                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">{"// CERTIFICATIONS"}</h2>
                 <div className="grid grid-cols-3 gap-4 mx-30 mb-10 mt-2 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-1">
                 {certs.map((c) => (
                     <div key={c.title} className="rd-card p-6 flex flex-col items-center text-center gap-3">

@@ -17,7 +17,7 @@ export default function Experience() {
 
         <div className="flex flex-row items-start justify-between gap-4 max-sm:flex-col">
           <div>
-            <h2 className="font-hud text-sm tracking-widest text-[var(--rd-red)] mb-1">// EXPERIENCE</h2>
+            <h2 className="font-hud text-sm tracking-widest text-[var(--rd-red)] mb-1">{"// EXPERIENCE"}</h2>
             <h3 className="font-hud text-xl font-bold tracking-wide max-sm:text-lg">HONEYWELL TECHNOLOGIES</h3>
             <p className="font-mono-hud text-sm text-[#a89a9a]">IT Intern — Atlanta, GA</p>
           </div>

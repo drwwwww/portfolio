@@ -103,7 +103,7 @@ export default function Projects() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
       >
-        <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// PROJECT ARCHIVE</h2>
+        <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">{"// PROJECT ARCHIVE"}</h2>
         <div className="grid grid-cols-2 gap-4 mx-30 mb-10 mt-2 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-1">
           {projects.map((p) => (
             <div key={p.title} className="rd-card p-5 flex flex-col">
