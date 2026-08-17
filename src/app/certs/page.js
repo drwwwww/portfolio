@@ -3,42 +3,38 @@ import { motion } from "motion/react"
 import Intro from "../components/intro";
 import Tab3 from "../components/tab3";
 
+const certs = [
+  { icon: "/sec.svg", title: "CompTIA Security+", sub: "Security Pro" },
+  { icon: "/net.svg", title: "CompTIA Network+", sub: "Network Pro" },
+  { icon: "/comp.svg", title: "CompTIA IT Fundamentals+", sub: "ITF+ Pro" },
+];
+
 export default function Certs() {
   return (
-    <div style={{ backgroundImage: "url('/red.png')" }}>
+    <div className="site-bg">
         <Intro></Intro>
         <Tab3></Tab3>
-        <div className="container bg-base-100  p-1">
+        <div className="container p-1 relative z-10">
                 <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8 }}
             >
-                <div className="grid grid-cols-2 gap-4 mx-30 mb-4 mt-2 max-sm:gap-1 max-sm:mx-5">
-                
-                <div className="card card-sm bg-black/30 backdrop-blur-md border border-black/20 rounded-lg shadow-md p-1">
-                <div className="card-body">
-                    
-                    <h2 className="card-title text-2xl"><img width="50" height="50" src="/comp.svg"></img>CompTIA: IT Fundamentals Pro</h2>
-                    
-                </div>
-                </div>
-
-                <div className="card card-sm bg-black/30 backdrop-blur-md border border-black/20 rounded-lg shadow-md p-1">
-                <div className="card-body">
-                    
-                    <h2 className="card-title text-2xl"><img width="50" height="50" src="/net.svg"></img>CompTIA: Network Pro</h2>
-                    
-                </div>
-                </div>
-
-                <div className="card card-sm bg-black/30 backdrop-blur-md border border-black/20 rounded-lg shadow-md p-1">
-                <div className="card-body">
-                    
-                    <h2 className="card-title text-2xl"><img width="50" height="50" src="/sec.svg"></img>CompTIA: Security Pro</h2>
-                    
-                </div>
-                </div>
+                <h2 className="font-hud text-center text-sm tracking-widest text-[var(--rd-red)] mt-6 mb-4">// CERTIFICATIONS</h2>
+                <div className="grid grid-cols-3 gap-4 mx-30 mb-10 mt-2 max-sm:gap-3 max-sm:mx-4 max-sm:grid-cols-1">
+                {certs.map((c) => (
+                    <div key={c.title} className="rd-card p-6 flex flex-col items-center text-center gap-3">
+                        <div className="rd-corner rd-corner-tl"></div>
+                        <div className="rd-corner rd-corner-tr"></div>
+                        <div className="rd-corner rd-corner-bl"></div>
+                        <div className="rd-corner rd-corner-br"></div>
+                        <img width="48" height="48" src={c.icon} alt={c.title} />
+                        <div>
+                            <h3 className="font-hud font-bold text-base tracking-wide">{c.title}</h3>
+                            <p className="font-mono-hud text-xs text-[#a89a9a] mt-1">{c.sub}</p>
+                        </div>
+                    </div>
+                ))}
                 </div>
                 </motion.div>
                 </div>
